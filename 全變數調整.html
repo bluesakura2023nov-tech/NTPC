@@ -592,6 +592,7 @@
             logEl.className = 'helper-text show info';
             logEl.innerHTML = `✅ <strong>解析成功！</strong>` + (logs.length > 0 ? `<br>• ${logs.join('<br>• ')}` : '');
             showToast("✅ JSON 解析成功");
+            window.scrollTo({ top: Math.max(document.body.scrollHeight, document.documentElement.scrollHeight), behavior: 'smooth' });
         } catch (err) {
             logEl.className = 'helper-text show warn';
             logEl.textContent = `❌ 解析失敗：${err.message}`;
